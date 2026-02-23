@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "cowork-plugin-management@knowledge-work-plugins": true,
+    "customer-support@knowledge-work-plugins": true,
+    "finance@knowledge-work-plugins": true,
+    "marketing@knowledge-work-plugins": true,
+    "sales@knowledge-work-plugins": true
+  }
+}
